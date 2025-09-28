@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>페이지를 찾을 수 없습니다</title>
+  <link rel="stylesheet" href="./src/css/dashboard.css">
+</head>
+<body>
+  <div class="container">
+    <div class="main-container">
+      <main class="main-content">
+        <div class="content-header">
+          <h1>404 - 페이지를 찾을 수 없습니다</h1>
+          <p>요청하신 페이지가 존재하지 않습니다.</p>
+          <a href="./" style="display: inline-block; margin-top: 20px; padding: 10px 20px; background: #007bff; color: white; text-decoration: none; border-radius: 5px;">
+            홈으로 돌아가기
+          </a>
+        </div>
+      </main>
+    </div>
+  </div>
+  
+  <script type="module">
+    // GitHub Pages에서 SPA 라우팅을 위해 404 페이지에서 원래 URL로 리다이렉트
+    // 단, 실제로는 클라이언트 사이드 라우팅이 구현되어야 함
+    const currentPath = window.location.pathname;
+    if (currentPath !== '/404.html') {
+      // 실제로는 여기서 클라이언트 사이드 라우팅 로직이 필요
+      console.log('Attempting to route to:', currentPath);
+    }
+  </script>
+</body>
+</html>
